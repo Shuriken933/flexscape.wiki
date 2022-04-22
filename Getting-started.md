@@ -1,8 +1,3 @@
-### Welcome to the Flexscape wiki!
-
-***
-
-Flexcape is a free open-source framework for build sites quickly.
 
 The only file you need is:
 * _flexcape / src / scss /_ **flexcape.min.css**
